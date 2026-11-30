@@ -17,6 +17,7 @@
   --font-title: "Zen Dots", var(--font);
   --font-head: "Unica One", var(--font);
   --font-fancy: "Cinzel Decorative", serif;
+  --font-bold: "Poppins", var(--font);
 }
 
 /* album colors, picked off each cover */
@@ -94,10 +95,10 @@ body::before {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-family: var(--font-logo);
+  font-family: var(--font-bold);
   font-size: 1.5rem;
-  font-weight: 400;
-  letter-spacing: 0.05em;
+  font-weight: 900;
+  letter-spacing: 0;
   color: var(--text);
   text-decoration: none;
 }
@@ -156,10 +157,16 @@ h1 {
 }
 
 h1.wordmark {
-  font-family: var(--font-logo);
+  font-family: var(--font-bold);
+  font-weight: 900;
   font-size: 3.4rem;
-  letter-spacing: 0.02em;
+  letter-spacing: -0.01em;
   color: var(--accent);
+}
+
+.hero .subtitle {
+  font-family: var(--font-bold);
+  font-weight: 900;
 }
 
 /* unica one's lowercase is small caps already */
@@ -188,8 +195,8 @@ a {
   border: 2px solid var(--accent-2);
   color: var(--accent-2);
   padding: 14px 20px;
-  font-family: var(--font-fancy);
-  font-weight: 700;
+  font-family: var(--font-bold);
+  font-weight: 900;
 }
 
 
