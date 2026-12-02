@@ -247,6 +247,7 @@ a {
   background: var(--face);
   border: 2px solid var(--edge);
   text-decoration: none;
+  transition: transform 0.12s ease, background-color 0.12s ease, border-color 0.12s ease;
 }
 
 .button::before,
@@ -258,6 +259,7 @@ a {
   transform: translate(7px, 7px);
   border: 2px solid var(--edge);
   background: repeating-linear-gradient(-45deg, var(--edge) 0 2px, transparent 2px 8px);
+  transition: transform 0.12s ease;
 }
 
 .button::after,
@@ -273,6 +275,7 @@ a {
 .button:hover {
   --face: var(--text);
   --edge: var(--text);
+  transform: translate(4px, 4px);
 }
 
 .button:focus-visible,
@@ -292,6 +295,12 @@ a {
 .album-links a:hover {
   --face: var(--edge);
   --face-text: var(--on-accent);
+  transform: translate(4px, 4px);
+}
+
+.button:hover::before,
+.album-links a:hover::before {
+  transform: translate(3px, 3px);
 }
 
 .button.back::after {
